@@ -27,7 +27,7 @@ h2 {
 }
 
 .bgc {
-  background-color: blue;
+  background-color: rgb(8, 8, 15);
 }
 
 .pdng {
@@ -377,7 +377,7 @@ form button {
 /* screen5 */
 
 .foto {
-  background-image: url(img/photo_of_packaging.png);
+  background-image: url(img/photo_of_packaging.webp);
   width: 50vw;
   background-repeat: no-repeat;
   background-size: cover;
